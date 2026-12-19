@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sec-audit-maintenance
-description: Maintain SigmaOS-sec-audit (sigmaos): Maintain SigmaOS-sec-audit implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-sec-audit (sigmaos): Maintain SigmaOS-sec-audit implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-sec-audit Maintenance & Parity Skill
