@@ -1,6 +1,6 @@
 # SigmaOS-sec-audit
 
-SigmaOS -sec-audit component.
+see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
