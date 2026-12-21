@@ -4,7 +4,7 @@ see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
-`SigmaOS-sec-audit` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-sec-audit` — Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
