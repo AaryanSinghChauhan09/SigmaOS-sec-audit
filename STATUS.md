@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -sec-audit component
+- **Description:** Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sec-audit` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
