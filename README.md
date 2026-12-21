@@ -1,6 +1,6 @@
 # SigmaOS-sec-audit
 
-- **Description:** see docs/FUTURE_PLAN_DISTROS.md in the main
+- **Description:** Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
 - **Kind:** component
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 2 source file(s), ~325 non-empty LOC
