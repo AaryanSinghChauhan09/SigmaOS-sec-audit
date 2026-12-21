@@ -1,6 +1,6 @@
 # SigmaOS-sec-audit Component Wiki
 
-SigmaOS SigmaOS-sec-audit component
+Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
 
 ## Overview
 
