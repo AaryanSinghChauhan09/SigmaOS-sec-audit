@@ -3,7 +3,7 @@ name = "sigmaos-sec-audit"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS security audit scanner (file permissions, secrets, configs)"
+description = "Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
