@@ -6,7 +6,7 @@ Cross-repo security audit scanner — severity counts, critical-finding detectio
 
 SigmaOS-sec-audit is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-sec-audit`
 
 **Depends on:** (none)
 
