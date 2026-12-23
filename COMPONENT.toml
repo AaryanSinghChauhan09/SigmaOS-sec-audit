@@ -1,5 +1,5 @@
 [component]
-name = "sec-audit"
+name = "SigmaOS-sec-audit"
 description = "Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering"
 id = "sigmaos-sec-audit"
 kind = "component"
