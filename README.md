@@ -2,9 +2,9 @@
 
 - **Description:** Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~325 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-sec-audit`
 
 ## Quick start
