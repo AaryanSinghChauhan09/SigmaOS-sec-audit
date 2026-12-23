@@ -15,4 +15,4 @@ provides = ["sigmaos-sec-audit"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
